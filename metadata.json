@@ -1,0 +1,6 @@
+{
+  "name": "Deskbot Firmware Installer",
+  "description": "ESP Web Tools based firmware installer for Deskbot Face",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
